@@ -11,5 +11,5 @@ func HandleOccupyDispatch(ctx context.Context, endpoint string, payload []byte) 
 	if strings.TrimSpace(endpoint) == "" {
 		return fmt.Errorf("empty occupy endpoint")
 	}
-	return PostOccupyNotify(context.Background(), endpoint, payload)
+	return PostOccupyNotify(ctx, endpoint, payload)
 }
